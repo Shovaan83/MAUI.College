@@ -1,0 +1,10 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\images\College.jpg
+wwwroot\images\student1.jpg
+wwwroot\index.html
+D:\Study Material\Third Year\Application Development\MauiApp1\wwwroot\css\app.css
+D:\Study Material\Third Year\Application Development\MauiApp1\wwwroot\css\bootstrap\bootstrap.min.css
+D:\Study Material\Third Year\Application Development\MauiApp1\wwwroot\css\bootstrap\bootstrap.min.css.map
+D:\Study Material\Third Year\Application Development\MauiApp1\wwwroot\index.html
